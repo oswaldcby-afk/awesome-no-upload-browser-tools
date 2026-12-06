@@ -37,6 +37,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Motricialy Online Image Editor](https://motricialy.com/tools/online-image-editor/) - Edits images locally in the browser with layers, text, drawing, cropping, adjustments, and filters.
 - [PicStudio](https://picstudio.app/) - Offers browser-local image editing, retouching, resizing, conversion, and on-device AI features.
 - [Pixmunk](https://pixmunk.com/) - Runs image background removal, upscaling, restoration, compression, OCR, and passport-photo tools on-device.
+- [PixShrinks 100 KB Image Compressor](https://pixshrinks.com/compress-image-to-100kb) - Checks JPEG and PNG files against a 100,000-byte limit in the browser, preserves pixel dimensions, and reports files that cannot meet the limit.
 - [SquareImage.dev](https://squareimage.dev/) - Makes rectangular photos square with blur, solid-color padding, resize, or crop while processing images locally in the browser.
 - [Squoosh](https://squoosh.app/) - Compresses and converts images locally using high-quality codecs without sending the image to a server.
 - [SVGFlow SVG Optimizer](https://svgflow.net/svg-optimizer) - Cleans and minifies SVG markup locally with configurable optimization passes.
