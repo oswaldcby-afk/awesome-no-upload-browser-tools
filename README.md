@@ -57,6 +57,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 ## Audio and Video
 
 - [AudioMass](https://www.audiomass.co/) - Full-featured open-source audio and waveform editor that runs entirely in the browser with no backend.
+- [File Squeezery Video Compressor](https://filesqueezery.com/compress-video/) - Compresses a video to a chosen file size and saves an MP4, using ffmpeg.wasm in the browser so the video is never uploaded.
 - [Hivly Audio Editor](https://hivly.net/audio/audio-editor/) - Edits audio locally with cut, trim, fades, gain changes, effects, and MP3 or WAV export.
 - [Nayan Editor](https://www.nayanui.com/video-editor) - Multi-track browser video editor using local WebCodecs processing with no upload requirement.
 - [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
