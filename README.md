@@ -89,6 +89,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [jsonfmt.dev](https://jsonfmt.dev/) - Local JSON toolkit for formatting, diffing, conversion, JWT decoding, repair, schema validation, and JSONPath evaluation.
 - [JupyterLite](https://jupyterlite.readthedocs.io/en/stable/try/lab/) - Runs a JupyterLab-style Python computing environment entirely in the browser with WebAssembly.
 - [KIVO Encrypt a File](https://kivotool.com/en/security/encrypt) - Encrypts files with AES-256 in the browser without uploading them.
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Classifies saved AI API responses and SSE error events locally in the browser without uploading pasted content or requiring an account.
 - [OpenQR](https://openqr.uk/) - Generates static QR codes locally in the browser with no sign-up or watermark; hosted dynamic-code and automation features are optional network services.
 
 ## Tool Suites
