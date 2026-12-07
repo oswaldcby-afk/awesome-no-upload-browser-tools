@@ -40,6 +40,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [SquareImage.dev](https://squareimage.dev/) - Makes rectangular photos square with blur, solid-color padding, resize, or crop while processing images locally in the browser.
 - [Squoosh](https://squoosh.app/) - Compresses and converts images locally using high-quality codecs without sending the image to a server.
 - [SVGFlow SVG Optimizer](https://svgflow.net/svg-optimizer) - Cleans and minifies SVG markup locally with configurable optimization passes.
+- [ThumbsPhoto](https://thumbsphoto.com/) - Removes backgrounds, compresses, resizes, converts, crops, upscales, and reads text from photos on the device, with no account.
 - [Watermarkerly](https://watermarkerly.com/) - Adds text or logo watermarks to images entirely in the browser.
 
 ## PDF and Documents
@@ -53,6 +54,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
+- [ThumbsPDF](https://thumbspdf.com/) - Merges, compresses, splits, signs, redacts, OCRs, and converts PDFs to and from Office formats locally in the browser, with no account.
 
 ## Audio and Video
 
