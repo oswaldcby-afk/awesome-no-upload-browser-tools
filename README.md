@@ -62,6 +62,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
 - [Tapecut](https://tapecut.app/) - Cuts, splits, fades, normalizes, and exports audio locally in the browser.
 - [video2mp4 Local MP4 Converter](https://video2mp4.com/convert-video-to-mp4/) - Remuxes MP4-compatible streams from selected local video files in the browser without uploading them.
+- [Whisper AI](https://whisperai.dev/offline-audio-to-text) - Transcribes audio and video locally with Whisper and exports editable transcripts or SRT and VTT captions without uploading the source file or requiring an account.
 
 ## Text and Writing
 
