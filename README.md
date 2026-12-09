@@ -53,6 +53,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
+- [Shrink a PDF](https://shrinkapdf.com/) - Compresses PDFs locally in the browser, with quality presets and an optional target size.
 
 ## Audio and Video
 
