@@ -85,7 +85,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 ## Developer and Security
 
 - [CyberChef](https://cyberchef.app/) - Client-side toolkit for encoding, encryption, compression, parsing, and data analysis, with a few clearly documented network-aware operations.
-- [Digital Scholar Event Schema Generator](https://digitalscholar.in/event-schema-generator/) - Generates copyable Event JSON-LD from event details entered in the browser.
+- [Digital Scholar Event Schema Generator](https://digitalscholar.in/event-schema-generator/) - Generates copyable Event JSON-LD locally in the browser, with optional markup validation through Google.
 - [JSON Formatter by Loreatec](https://tools.loreatec.jp/data/format-json/) - Formats, validates, and downloads JSON locally in the browser.
 - [jsonfmt.dev](https://jsonfmt.dev/) - Local JSON toolkit for formatting, diffing, conversion, JWT decoding, repair, schema validation, and JSONPath evaluation.
 - [JupyterLite](https://jupyterlite.readthedocs.io/en/stable/try/lab/) - Runs a JupyterLab-style Python computing environment entirely in the browser with WebAssembly.
