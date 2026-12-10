@@ -81,6 +81,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [doff](https://doff-franklioxygen.vercel.app/) - Local-first diff workspace for text, images, PDFs, spreadsheets, and folders; file comparison happens in the browser.
 - [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
 - [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
+- [Supplier Sheet Check](https://supplier-sheet-check.pulkitmagesh2021.chatgpt.site/tools/vendor-merge/) - Matches supplier catalogs by SKU and compares unit costs locally in the browser.
 
 ## Developer and Security
 
