@@ -94,6 +94,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 ## Tool Suites
 
 - [Candid Tools](https://candidtools.com/) - Collection of client-side image, PDF, formatting, and utility tools; file-processing tools stay in the browser, while a small number of lookup features use network services.
+- [Display Checkup](https://www.displaycheckup.com/) - Runs monitor checks for dead pixels, uniformity, burn-in, and refresh timing entirely in the browser; reports are generated locally and phone photos attach through a peer-to-peer connection without touching a server.
 - [DuneTools](https://www.dunetools.com/) - Local-first PDF, image, media, and utility collection built around WebAssembly and browser processing.
 - [Hivly](https://hivly.net/) - Large collection of browser-local image, PDF, audio, video, text, spreadsheet, and file utilities with no file uploads.
 - [LocalTools](https://localtools.io/) - Browser-local image, PDF, document, calculator, and utility collection with no account requirement.
