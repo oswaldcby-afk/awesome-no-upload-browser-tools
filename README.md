@@ -96,6 +96,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Candid Tools](https://candidtools.com/) - Collection of client-side image, PDF, formatting, and utility tools; file-processing tools stay in the browser, while a small number of lookup features use network services.
 - [DuneTools](https://www.dunetools.com/) - Local-first PDF, image, media, and utility collection built around WebAssembly and browser processing.
 - [Hivly](https://hivly.net/) - Large collection of browser-local image, PDF, audio, video, text, spreadsheet, and file utilities with no file uploads.
+- [Kitnix](https://www.kitnix.tools/) - Provides browser-local PDF editing, document conversion, image processing, developer tools, and utilities without uploading user files.
 - [LocalTools](https://localtools.io/) - Browser-local image, PDF, document, calculator, and utility collection with no account requirement.
 - [No Upload](https://noupload.dev/) - Local-only tools for PDFs, spreadsheets, images, invoices, and related small tasks.
 - [NoCloudFiles](https://nocloudfiles.com/) - Select contacts from a vCard backup, convert shifts to calendar events, and clean CSV files locally in the browser.
