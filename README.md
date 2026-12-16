@@ -36,6 +36,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Motricialy Animated Discord Icon & Banner Maker](https://motricialy.com/tools/animated-discord-icon-banner-maker/) - Customizes animated templates, text, colors, and logos and renders looping Discord GIFs locally in the browser.
 - [Motricialy Online Image Editor](https://motricialy.com/tools/online-image-editor/) - Edits images locally in the browser with layers, text, drawing, cropping, adjustments, and filters.
 - [PicStudio](https://picstudio.app/) - Offers browser-local image editing, retouching, resizing, conversion, and on-device AI features.
+- [PixelArtHive](https://pixelarthive.com/) - Converts images to pixel art with a chosen grid and color limit, and exports PNGs entirely in the browser.
 - [Pixmunk](https://pixmunk.com/) - Runs image background removal, upscaling, restoration, compression, OCR, and passport-photo tools on-device.
 - [SquareImage.dev](https://squareimage.dev/) - Makes rectangular photos square with blur, solid-color padding, resize, or crop while processing images locally in the browser.
 - [Squoosh](https://squoosh.app/) - Compresses and converts images locally using high-quality codecs without sending the image to a server.
