@@ -28,6 +28,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 ## Image and Design
 
 - [Compressly](https://getcompressly.com/) - Batch-compresses and converts JPG, PNG, WebP, AVIF, and JXL images with WebAssembly codecs in the browser.
+- [DevXR Studio Free GLB Viewer](https://studio.devxr.fr/tools/free-glb-viewer) - Inspect a 3D model’s textures and animations directly in the browser without uploading the GLB or creating an account.
 - [Dynapik](https://dynapik.com/) - Edits, resizes, crops, converts, and removes backgrounds from images without uploading the source files.
 - [ExifHub EXIF Remover](https://exifhub.com/exif-remover/) - Removes camera, GPS, and other embedded metadata from JPEG and PNG images locally.
 - [image0.dev](https://image0.dev/) - Resizes, compresses, converts, batches, and strips image metadata locally, with offline support after loading.
