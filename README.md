@@ -90,6 +90,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [JupyterLite](https://jupyterlite.readthedocs.io/en/stable/try/lab/) - Runs a JupyterLab-style Python computing environment entirely in the browser with WebAssembly.
 - [KIVO Encrypt a File](https://kivotool.com/en/security/encrypt) - Encrypts files with AES-256 in the browser without uploading them.
 - [OpenQR](https://openqr.uk/) - Generates static QR codes locally in the browser with no sign-up or watermark; hosted dynamic-code and automation features are optional network services.
+- [QRevermore](https://qrevermore.com/) - Converts CSV rows into a ZIP of static QR codes locally in the browser without uploading the file.
 
 ## Tool Suites
 
