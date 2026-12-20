@@ -93,6 +93,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 ## Tool Suites
 
+- [BatchAce](https://batchace.com/) - Converts, merges, and organizes documents, images, audio, and video and prepares PDFs for print, with files processed locally in the browser.
 - [Candid Tools](https://candidtools.com/) - Collection of client-side image, PDF, formatting, and utility tools; file-processing tools stay in the browser, while a small number of lookup features use network services.
 - [DuneTools](https://www.dunetools.com/) - Local-first PDF, image, media, and utility collection built around WebAssembly and browser processing.
 - [Hivly](https://hivly.net/) - Large collection of browser-local image, PDF, audio, video, text, spreadsheet, and file utilities with no file uploads.
