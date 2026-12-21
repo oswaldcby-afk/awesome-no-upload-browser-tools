@@ -100,6 +100,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [No Upload](https://noupload.dev/) - Local-only tools for PDFs, spreadsheets, images, invoices, and related small tasks.
 - [NoCloudFiles](https://nocloudfiles.com/) - Select contacts from a vCard backup, convert shifts to calendar events, and clean CSV files locally in the browser.
 - [Tools Without AI](https://toolswithoutai.com/) - Large collection of client-side image, PDF, data, developer, text, color, Markdown, and SEO utilities.
+- [ToolsOnDevice](https://toolsondevice.com/) - Collection of image, PDF, video, audio, spreadsheet, and text tools that process files in the browser; AI and OCR tools download their models on first use.
 - [useonlinetools](https://useonlinetools.com/) - Open-source browser utilities for PDF, image, developer, and conversion tasks with no file uploads.
 
 ## Contributing
