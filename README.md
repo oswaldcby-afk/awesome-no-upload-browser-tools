@@ -79,6 +79,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Bryant Smith CSV Deduplicator](https://tools.bryantsmith.com/tools/csv-deduplicator/) - Removes duplicate CSV rows locally with configurable key columns and matching options.
 - [CSV Recipe](https://vit-percentage-recovery.cektekstudios.chatgpt.site/csv-recipe/) - Selects, reorders, and renames CSV columns locally, with reusable JSON recipes for repeated exports.
 - [doff](https://doff-franklioxygen.vercel.app/) - Local-first diff workspace for text, images, PDFs, spreadsheets, and folders; file comparison happens in the browser.
+- [HuangTools CSV Cleaner](https://huangtools.github.io/csv-cleaner/) - Trims whitespace, removes empty and duplicate rows, and normalizes CSV headers locally with a before/after preview; free and no sign-up.
 - [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
 - [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
 
