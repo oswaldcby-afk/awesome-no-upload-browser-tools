@@ -2,7 +2,7 @@
 
 > Browser tools that perform their core work locally, so files and text do not need to be sent to an application server.
 
-Last reviewed: 2026-09-21.
+Last full list review: 2026-09-21.
 
 ## Contents
 
@@ -17,7 +17,9 @@ Last reviewed: 2026-09-21.
 
 ## Scope
 
-This list focuses on useful web tools whose core processing happens in the browser or otherwise stays on the user's device.
+We select tools for specific tasks that run locally in the browser. Each recommendation must offer a useful free workflow through to the result, without an account, payment details or sending user content to a server. We look for reliable output and a concrete advantage over the closest alternative already listed.
+
+We accept no payment or link exchanges for inclusion. Existing entries are subject to the same [selection criteria](CONTRIBUTING.md) as new submissions. Report changed behavior with a reproducible example using synthetic data.
 
 A tool can still qualify if it downloads application code, fonts, codecs, models, or other assets from the web. Optional features may also use network services. The important part is that the core task listed here does not require sending the user's file or pasted content to the tool's application server.
 

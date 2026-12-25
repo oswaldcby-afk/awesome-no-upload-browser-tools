@@ -1,22 +1,23 @@
-## What does this PR change?
+## Change and affiliation
 
-<!-- Add, update, or remove a tool. -->
+<!-- For corrections or removals, describe the change and evidence. Skip the new listing fields. State any connection to the tool or write "None". -->
 
-## Checklist
+## New listing
 
-- [ ] I checked the existing list and open PRs for duplicates.
-- [ ] The core listed task runs locally in the browser/on the user's device.
-- [ ] The core listed task does not require sending the user's file or pasted content to the application's server.
-- [ ] The core listed task is usable without creating an account.
-- [ ] I added the entry to the most specific category and kept alphabetical order.
-- [ ] The description is factual, concise, and ends with a period.
-- [ ] I included evidence of local/client-side processing below.
-- [ ] I disclosed below if I am affiliated with the submitted project.
+<!-- One product per PR. Read CONTRIBUTING.md. Use synthetic samples only. -->
 
-## Evidence of local processing
+- Closest listed alternative and concrete advantage, or gap filled:
+- Free workflow and limits, including export and watermarks:
+- Browser, sample input and steps performed:
+- Expected and observed results, including one edge case:
+- Local processing documentation or source URL:
+- Observed network activity, optional cloud features and remaining uncertainties:
 
-<!-- Link to documentation, privacy notes, source code, or another verifiable source. -->
+## Checks for additions
 
-## Affiliation disclosure
-
-<!-- State your relationship to the project, or write "None". -->
+- [ ] I checked the README and open submissions for duplicates.
+- [ ] The direct HTTPS link has no tracking or affiliate parameters.
+- [ ] The entry is alphabetical, in the most specific category and uses one factual sentence.
+- [ ] The workflow produces a usable result without registration, payment details or trial activation.
+- [ ] The workflow keeps inputs and derived content on the device.
+- [ ] I verified the claims, including any AI-assisted text, and disclosed my affiliation.
