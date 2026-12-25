@@ -63,6 +63,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
 - [Tapecut](https://tapecut.app/) - Cuts, splits, fades, normalizes, and exports audio locally in the browser.
 - [video2mp4 Local MP4 Converter](https://video2mp4.com/convert-video-to-mp4/) - Remuxes MP4-compatible streams from selected local video files in the browser without uploading them.
+- [VidSlim Frame Extractor](https://vidslim.com/video-to-image-converter) - Extracts still frames from local videos in the browser and exports a ZIP with a timestamp table.
 
 ## Text and Writing
 
@@ -78,8 +79,10 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 - [99tools CSV & Excel Viewer](https://99tools.dev/tools/csv-viewer) - Opens CSV, TSV, Excel, and OpenDocument spreadsheets locally for sorting, searching, and export.
 - [Bryant Smith CSV Deduplicator](https://tools.bryantsmith.com/tools/csv-deduplicator/) - Removes duplicate CSV rows locally with configurable key columns and matching options.
+- [CSV Join Check](https://csv-join-check.deed.page/) - Predicts row counts before joining two CSV files locally and exports record numbers for duplicate, missing or unmatched keys.
 - [CSV Recipe](https://vit-percentage-recovery.cektekstudios.chatgpt.site/csv-recipe/) - Selects, reorders, and renames CSV columns locally, with reusable JSON recipes for repeated exports.
 - [doff](https://doff-franklioxygen.vercel.app/) - Local-first diff workspace for text, images, PDFs, spreadsheets, and folders; file comparison happens in the browser.
+- [Formatide CSV to JSON](https://formatide.com/csv-to-json) - Converts CSV files locally to JSON arrays, preserving identifiers as strings and flagging duplicate headers or inconsistent row lengths.
 - [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
 - [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
 
