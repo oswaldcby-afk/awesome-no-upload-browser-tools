@@ -29,6 +29,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 ## Image and Design
 
+- [CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker) - Converts a photo into a flat or curved lithophane STL in the browser without uploading the photo.
 - [Compressly](https://getcompressly.com/) - Batch-compresses and converts JPG, PNG, WebP, AVIF, and JXL images with WebAssembly codecs in the browser.
 - [Cross-Stitch Studio](https://cross-stitch.erwan-boehm.fr/projects/new?method=direct) - Converts a photo locally into an editable stitch chart and printable PDF in direct guest mode (AI preparation and account saves upload the photo).
 - [Dynapik](https://dynapik.com/) - Edits, resizes, crops, converts, and removes backgrounds from images without uploading the source files.
