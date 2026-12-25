@@ -62,6 +62,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [AudioMass](https://www.audiomass.co/) - Full-featured open-source audio and waveform editor that runs entirely in the browser with no backend.
 - [Nayan Editor](https://www.nayanui.com/video-editor) - Multi-track browser video editor using local WebCodecs processing with no upload requirement.
 - [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
+- [Sound Tools Stem Splitter](https://soundtools.app/stem-splitter/) - Separates a mix into vocals, drums, bass and other instruments with a model that runs locally in the browser.
 - [Tapecut](https://tapecut.app/) - Cuts, splits, fades, normalizes, and exports audio locally in the browser.
 - [video2mp4 Local MP4 Converter](https://video2mp4.com/convert-video-to-mp4/) - Remuxes MP4-compatible streams from selected local video files in the browser without uploading them.
 - [VidSlim Frame Extractor](https://vidslim.com/video-to-image-converter) - Extracts still frames from local videos in the browser and exports a ZIP with a timestamp table.
