@@ -56,6 +56,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
+- [ToMD (tomd.tools)](https://tomd.tools/?utm_source=awesome-no-upload-browser-tools&utm_medium=referral&utm_campaign=directory) - Converts PDF, Word, Excel, PowerPoint, HTML, CSV and scans to Markdown locally in the browser, without uploading the file.
 
 ## Audio and Video
 
