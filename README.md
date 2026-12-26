@@ -44,6 +44,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Squoosh](https://squoosh.app/) - Compresses and converts images locally using high-quality codecs without sending the image to a server.
 - [SVGFlow SVG Optimizer](https://svgflow.net/svg-optimizer) - Cleans and minifies SVG markup locally with configurable optimization passes.
 - [Watermarkerly](https://watermarkerly.com/) - Adds text or logo watermarks to images entirely in the browser.
+- [xmmtools PNG to ICO](https://xmmtools.com/en/png-to-ico/) - Converts PNG, JPG, WebP or SVG to a multi-size ICO, or a full favicon set with HTML tags, in the browser.
 
 ## PDF and Documents
 
