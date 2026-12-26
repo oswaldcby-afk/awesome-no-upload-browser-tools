@@ -103,6 +103,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [LocalTools](https://localtools.io/) - Browser-local image, PDF, document, calculator, and utility collection with no account requirement.
 - [No Upload](https://noupload.dev/) - Local-only tools for PDFs, spreadsheets, images, invoices, and related small tasks.
 - [NoCloudFiles](https://nocloudfiles.com/) - Select contacts from a vCard backup, convert shifts to calendar events, and clean CSV files locally in the browser.
+- [Toolardo](https://toolardo.com/) - Browser-local tools for extracting PDF tables, cleaning spreadsheets, inspecting databases, editing documents and processing scientific data without requiring file uploads for supported local workflows.
 - [Tools Without AI](https://toolswithoutai.com/) - Large collection of client-side image, PDF, data, developer, text, color, Markdown, and SEO utilities.
 - [useonlinetools](https://useonlinetools.com/) - Open-source browser utilities for PDF, image, developer, and conversion tasks with no file uploads.
 
