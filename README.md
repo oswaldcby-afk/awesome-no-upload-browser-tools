@@ -86,6 +86,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Formatide CSV to JSON](https://formatide.com/csv-to-json) - Converts CSV files locally to JSON arrays, preserving identifiers as strings and flagging duplicate headers or inconsistent row lengths.
 - [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
 - [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
+- [Zetrenoid](https://zetrenoid.com/) - Browser-based CSV validator, merger, splitter, viewer, and diff, Excel duplicate remover, JSONL to CSV, Parquet viewer, and SQLite viewer that run locally; the CSV cleaner and Parquet to CSV tools use server-assisted processing.
 
 ## Developer and Security
 
