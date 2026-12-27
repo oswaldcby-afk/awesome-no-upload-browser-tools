@@ -47,6 +47,8 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 ## PDF and Documents
 
+- [300KB PDF](https://300kbpdf.com/) - Compresses a PDF to an exact KB target and merges, splits, crops, signs, OCRs and converts PDFs and images locally in the browser, without an upload or an account.
+
 - [ClawPDF](https://clawpdf.netlify.app/) - Edits, merges, splits, rotates, watermarks, OCRs, and reorganizes PDFs in a static client-side app.
 - [CrabPDF](https://crabpdf.com/) - Provides a local PDF workspace for editing, annotation, OCR, redaction, page organization, and export.
 - [Mango PDF Editor](https://getmangoapp.com/pdf-editor/) - Adds text, drawing, highlights, merge, split, rotation, and page management entirely in the browser.
