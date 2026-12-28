@@ -56,6 +56,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
+- [taxtello E-Rechnung prüfen](https://taxtello.de/e-rechnung-pruefen) - Reads XRechnung XML and ZUGFeRD PDF invoices locally in the browser, shows them in readable form and checks selected rules.
 
 ## Audio and Video
 
