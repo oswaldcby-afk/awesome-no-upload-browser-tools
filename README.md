@@ -79,6 +79,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 ## Data and Spreadsheets
 
 - [99tools CSV & Excel Viewer](https://99tools.dev/tools/csv-viewer) - Opens CSV, TSV, Excel, and OpenDocument spreadsheets locally for sorting, searching, and export.
+- [Baljugalpi Check](https://baljugalpi.spacev-7383.chatgpt.site/check/en) - Compares two pasted columns of order line IDs in the browser and shows duplicate, shared, and missing IDs with their row numbers.
 - [Bryant Smith CSV Deduplicator](https://tools.bryantsmith.com/tools/csv-deduplicator/) - Removes duplicate CSV rows locally with configurable key columns and matching options.
 - [CSV Join Check](https://csv-join-check.deed.page/) - Predicts row counts before joining two CSV files locally and exports record numbers for duplicate, missing or unmatched keys.
 - [CSV Recipe](https://vit-percentage-recovery.cektekstudios.chatgpt.site/csv-recipe/) - Selects, reorders, and renames CSV columns locally, with reusable JSON recipes for repeated exports.
