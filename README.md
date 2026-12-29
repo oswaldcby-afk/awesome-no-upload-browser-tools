@@ -33,6 +33,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Cross-Stitch Studio](https://cross-stitch.erwan-boehm.fr/projects/new?method=direct) - Converts a photo locally into an editable stitch chart and printable PDF in direct guest mode (AI preparation and account saves upload the photo).
 - [Dynapik](https://dynapik.com/) - Edits, resizes, crops, converts, and removes backgrounds from images without uploading the source files.
 - [ExifHub EXIF Remover](https://exifhub.com/exif-remover/) - Removes camera, GPS, and other embedded metadata from JPEG and PNG images locally.
+- [FotoApta](https://fotoapta.com/en/) - Checks document-photo framing and exports size-specific crops, 4×6 print sheets, and A4 PDFs locally in the browser.
 - [image0.dev](https://image0.dev/) - Resizes, compresses, converts, batches, and strips image metadata locally, with offline support after loading.
 - [MassiveImg](https://massiveimg.com/) - Provides local image conversion and on-device AI image tools using browser-side WebAssembly.
 - [Metadata Remover](https://ianonymous3000.github.io/metadata-remover/) - Strips metadata from images, PDFs, Office documents, audio, video, and other supported files locally with WebAssembly.
