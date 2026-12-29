@@ -86,6 +86,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Formatide CSV to JSON](https://formatide.com/csv-to-json) - Converts CSV files locally to JSON arrays, preserving identifiers as strings and flagging duplicate headers or inconsistent row lengths.
 - [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
 - [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
+- [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) - Reviews up to 25 selected rows per source from invoice/payment XLSX, CSV, TSV or pasted tables by shared exact references, keeping file processing and original-row evidence in the desktop browser.
 
 ## Developer and Security
 
