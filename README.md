@@ -62,6 +62,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [AudioMass](https://www.audiomass.co/) - Full-featured open-source audio and waveform editor that runs entirely in the browser with no backend.
 - [Nayan Editor](https://www.nayanui.com/video-editor) - Multi-track browser video editor using local WebCodecs processing with no upload requirement.
 - [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
+- [SpokesX Video Storyboard Planner](https://www.spokesx.com/tools/ai-video-storyboard-shot-planner) - Plans short-form four-beat video storyboards, spoken word budgets, vertical safe zones, and Markdown shot lists locally in the browser with no account or upload.
 - [Tapecut](https://tapecut.app/) - Cuts, splits, fades, normalizes, and exports audio locally in the browser.
 - [video2mp4 Local MP4 Converter](https://video2mp4.com/convert-video-to-mp4/) - Remuxes MP4-compatible streams from selected local video files in the browser without uploading them.
 - [VidSlim Frame Extractor](https://vidslim.com/video-to-image-converter) - Extracts still frames from local videos in the browser and exports a ZIP with a timestamp table.
