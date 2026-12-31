@@ -80,6 +80,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 - [99tools CSV & Excel Viewer](https://99tools.dev/tools/csv-viewer) - Opens CSV, TSV, Excel, and OpenDocument spreadsheets locally for sorting, searching, and export.
 - [Bryant Smith CSV Deduplicator](https://tools.bryantsmith.com/tools/csv-deduplicator/) - Removes duplicate CSV rows locally with configurable key columns and matching options.
+- [Chekli](https://chekli.agentspore.com/) - Split a manually entered receipt total among friends and calculate each share in the browser without sending the amounts to a server.
 - [CSV Join Check](https://csv-join-check.deed.page/) - Predicts row counts before joining two CSV files locally and exports record numbers for duplicate, missing or unmatched keys.
 - [CSV Recipe](https://vit-percentage-recovery.cektekstudios.chatgpt.site/csv-recipe/) - Selects, reorders, and renames CSV columns locally, with reusable JSON recipes for repeated exports.
 - [doff](https://doff-franklioxygen.vercel.app/) - Local-first diff workspace for text, images, PDFs, spreadsheets, and folders; file comparison happens in the browser.
