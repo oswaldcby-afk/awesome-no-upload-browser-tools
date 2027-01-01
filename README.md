@@ -33,6 +33,7 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [Cross-Stitch Studio](https://cross-stitch.erwan-boehm.fr/projects/new?method=direct) - Converts a photo locally into an editable stitch chart and printable PDF in direct guest mode (AI preparation and account saves upload the photo).
 - [Dynapik](https://dynapik.com/) - Edits, resizes, crops, converts, and removes backgrounds from images without uploading the source files.
 - [ExifHub EXIF Remover](https://exifhub.com/exif-remover/) - Removes camera, GPS, and other embedded metadata from JPEG and PNG images locally.
+- [Fileraz Compress Photo to Exact KB](https://www.fileraz.com/tools/exam-tools/compress-photo-to-exact-kb) - Compresses a photo or signature locally to a chosen maximum KB and flags results below an optional minimum, for forms that require a size range.
 - [image0.dev](https://image0.dev/) - Resizes, compresses, converts, batches, and strips image metadata locally, with offline support after loading.
 - [MassiveImg](https://massiveimg.com/) - Provides local image conversion and on-device AI image tools using browser-side WebAssembly.
 - [Metadata Remover](https://ianonymous3000.github.io/metadata-remover/) - Strips metadata from images, PDFs, Office documents, audio, video, and other supported files locally with WebAssembly.
